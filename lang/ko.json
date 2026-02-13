@@ -1,0 +1,78 @@
+{
+    "game_title": "전술 습격",
+    "menu": {
+        "start_game": "게임 시작",
+        "weapon_customization": "무기 커스터마이징",
+        "settings": "설정",
+        "language": "언어",
+        "exit": "종료"
+    },
+    "game": {
+        "health": "체력",
+        "armor": "방어구",
+        "ammo": "탄약",
+        "weapon": "무기",
+        "press_b_customize": "B키로 커스터마이징 열기",
+        "press_esc_pause": "ESC로 일시정지"
+    },
+    "weapon": {
+        "glock18": "글록18",
+        "desert_eagle": "디저트 이글",
+        "mp9": "MP9",
+        "p90": "P90",
+        "ak47": "AK-47",
+        "m4a4": "M4A4",
+        "awp": "AWP",
+        "mag7": "MAG-7",
+        "negev": "네게브"
+    },
+    "attachment": {
+        "muzzle": {
+            "silencer": "소음기",
+            "compensator": "보정기"
+        },
+        "scope": {
+            "red_dot": "레드닛",
+            "holographic": "홀로그래픽",
+            "acog": "ACOG"
+        },
+        "grip": {
+            "vertical": "수직 그립",
+            "angled": "각진 그립"
+        },
+        "magazine": {
+            "quick": "빠른 탄막",
+            "extended": "확장 탄막"
+        },
+        "skin": {
+            "default": "기본",
+            "desert": "사막",
+            "forest": "숲",
+            "arctic": "북극",
+            "red_tiger": "레드타이거"
+        }
+    },
+    "customization": {
+        "title": "무기 커스터마이징",
+        "muzzle": "총구",
+        "scope": "조준경",
+        "grip": "그립",
+        "magazine": "탄막",
+        "skin": "스킨",
+        "back": "뒤로",
+        "apply": "적용",
+        "reset": "초기화"
+    },
+    "settings": {
+        "title": "설정",
+        "language": "언어",
+        "sound": "음량",
+        "mouse_sensitivity": "마우스 감도",
+        "back": "뒤로"
+    },
+    "pause": {
+        "title": "일시정지",
+        "resume": "계속하기",
+        "main_menu": "메인으로"
+    }
+}

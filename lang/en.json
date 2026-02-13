@@ -1,0 +1,78 @@
+{
+    "game_title": "Tactical Strike",
+    "menu": {
+        "start_game": "Start Game",
+        "weapon_customization": "Weapon Customization",
+        "settings": "Settings",
+        "language": "Language",
+        "exit": "Exit"
+    },
+    "game": {
+        "health": "Health",
+        "armor": "Armor",
+        "ammo": "Ammo",
+        "weapon": "Weapon",
+        "press_b_customize": "Press B to open customization",
+        "press_esc_pause": "Press ESC to pause"
+    },
+    "weapon": {
+        "glock18": "Glock-18",
+        "desert_eagle": "Desert Eagle",
+        "mp9": "MP9",
+        "p90": "P90",
+        "ak47": "AK-47",
+        "m4a4": "M4A4",
+        "awp": "AWP",
+        "mag7": "MAG-7",
+        "negev": "Negev"
+    },
+    "attachment": {
+        "muzzle": {
+            "silencer": "Silencer",
+            "compensator": "Compensator"
+        },
+        "scope": {
+            "red_dot": "Red Dot",
+            "holographic": "Holographic",
+            "acog": "ACOG"
+        },
+        "grip": {
+            "vertical": "Vertical Grip",
+            "angled": "Angled Grip"
+        },
+        "magazine": {
+            "quick": "Quick Mag",
+            "extended": "Extended Mag"
+        },
+        "skin": {
+            "default": "Default",
+            "desert": "Desert",
+            "forest": "Forest",
+            "arctic": "Arctic",
+            "red_tiger": "Red Tiger"
+        }
+    },
+    "customization": {
+        "title": "Weapon Customization",
+        "muzzle": "Muzzle",
+        "scope": "Scope",
+        "grip": "Grip",
+        "magazine": "Magazine",
+        "skin": "Skin",
+        "back": "Back",
+        "apply": "Apply",
+        "reset": "Reset"
+    },
+    "settings": {
+        "title": "Settings",
+        "language": "Language",
+        "sound": "Volume",
+        "mouse_sensitivity": "Mouse Sensitivity",
+        "back": "Back"
+    },
+    "pause": {
+        "title": "Paused",
+        "resume": "Resume",
+        "main_menu": "Main Menu"
+    }
+}

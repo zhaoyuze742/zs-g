@@ -1,0 +1,78 @@
+{
+    "game_title": "戰術突擊",
+    "menu": {
+        "start_game": "開始遊戲",
+        "weapon_customization": "武器改裝",
+        "settings": "設定",
+        "language": "語言",
+        "exit": "退出"
+    },
+    "game": {
+        "health": "生命",
+        "armor": "護甲",
+        "ammo": "彈藥",
+        "weapon": "武器",
+        "press_b_customize": "按B打開改裝選單",
+        "press_esc_pause": "按ESC暫停"
+    },
+    "weapon": {
+        "glock18": "格洛克18",
+        "desert_eagle": "沙漠之鷹",
+        "mp9": "MP9衝鋒槍",
+        "p90": "P90",
+        "ak47": "AK-47",
+        "m4a4": "M4A4",
+        "awp": "AWP狙擊槍",
+        "mag7": "MAG-7霰彈槍",
+        "negev": "內格夫輕機槍"
+    },
+    "attachment": {
+        "muzzle": {
+            "silencer": "消音器",
+            "compensator": "槍口補償器"
+        },
+        "scope": {
+            "red_dot": "紅點瞄準鏡",
+            "holographic": "全息瞄準鏡",
+            "acog": "ACOG瞄準鏡"
+        },
+        "grip": {
+            "vertical": "垂直握把",
+            "angled": "斜握把"
+        },
+        "magazine": {
+            "quick": "快速彈匣",
+            "extended": "擴容彈匣"
+        },
+        "skin": {
+            "default": "預設",
+            "desert": "沙漠",
+            "forest": "森林",
+            "arctic": "北極",
+            "red_tiger": "紅虎"
+        }
+    },
+    "customization": {
+        "title": "武器改裝",
+        "muzzle": "槍口",
+        "scope": "瞄準鏡",
+        "grip": "握把",
+        "magazine": "彈匣",
+        "skin": "皮膚",
+        "back": "返回",
+        "apply": "應用",
+        "reset": "重置"
+    },
+    "settings": {
+        "title": "設定",
+        "language": "語言",
+        "sound": "音量",
+        "mouse_sensitivity": "滑鼠靈敏度",
+        "back": "返回"
+    },
+    "pause": {
+        "title": "已暫停",
+        "resume": "繼續遊戲",
+        "main_menu": "返回主選單"
+    }
+}

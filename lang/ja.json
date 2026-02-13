@@ -1,0 +1,78 @@
+{
+    "game_title": "タクティカルストライク",
+    "menu": {
+        "start_game": "ゲーム開始",
+        "weapon_customization": "武器カスタマイズ",
+        "settings": "設定",
+        "language": "言語",
+        "exit": "終了"
+    },
+    "game": {
+        "health": "体力",
+        "armor": "アーマー",
+        "ammo": "弾薬",
+        "weapon": "武器",
+        "press_b_customize": "Bキーでカスタマイズ",
+        "press_esc_pause": "ESCで一時停止"
+    },
+    "weapon": {
+        "glock18": "グロック18",
+        "desert_eagle": "デザートイーグル",
+        "mp9": "MP9",
+        "p90": "P90",
+        "ak47": "AK-47",
+        "m4a4": "M4A4",
+        "awp": "AWP",
+        "mag7": "MAG-7",
+        "negev": "ネgev"
+    },
+    "attachment": {
+        "muzzle": {
+            "silencer": "サプレッサー",
+            "compensator": "コンパensator"
+        },
+        "scope": {
+            "red_dot": "レッドドット",
+            "holographic": "ホログラフィック",
+            "acog": "ACOG"
+        },
+        "grip": {
+            "vertical": "フォリオontal Grip",
+            "angled": "アングルドグリップ"
+        },
+        "magazine": {
+            "quick": "クイックマガジン",
+            "extended": "拡張マガジン"
+        },
+        "skin": {
+            "default": "デフォルト",
+            "desert": "砂漠",
+            "forest": "森",
+            "arctic": "北極",
+            "red_tiger": "レッドタイガー"
+        }
+    },
+    "customization": {
+        "title": "武器カスタマイズ",
+        "muzzle": "マズル",
+        "scope": "スコープ",
+        "grip": "グリップ",
+        "magazine": "マガジン",
+        "skin": "スキン",
+        "back": "戻る",
+        "apply": "適用",
+        "reset": "リセット"
+    },
+    "settings": {
+        "title": "設定",
+        "language": "言語",
+        "sound": "音量",
+        "mouse_sensitivity": "マウス感度",
+        "back": "戻る"
+    },
+    "pause": {
+        "title": "一時停止",
+        "resume": "再開",
+        "main_menu": "メインメニュー"
+    }
+}
